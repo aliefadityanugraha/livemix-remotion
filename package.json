@@ -1,0 +1,43 @@
+{
+  "name": "livemix-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion video & TikTok photo-slide project documenting LiveMix v0.0.1-alpha.7 (Indonesian).",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion bundle",
+    "render:ep1": "remotion render src/index.ts Episode1LiveMix out/episode-1.mp4 --codec=h264 --crf=18",
+    "render:ep2": "remotion render src/index.ts Episode2LiveMix out/episode-2.mp4 --codec=h264 --crf=18",
+    "render:ep3": "remotion render src/index.ts Episode3LiveMix out/episode-3.mp4 --codec=h264 --crf=18",
+    "render:ep4": "remotion render src/index.ts Episode4LiveMix out/episode-4.mp4 --codec=h264 --crf=18",
+    "render:ep5": "remotion render src/index.ts Episode5LiveMix out/episode-5.mp4 --codec=h264 --crf=18",
+    "render:ep6": "remotion render src/index.ts Episode6LiveMix out/episode-6.mp4 --codec=h264 --crf=18",
+    "render:ep7": "remotion render src/index.ts Episode7LiveMix out/episode-7.mp4 --codec=h264 --crf=18",
+    "render:ep8": "remotion render src/index.ts Episode8LiveMix out/episode-8.mp4 --codec=h264 --crf=18",
+    "render:ep9": "remotion render src/index.ts Episode9LiveMix out/episode-9.mp4 --codec=h264 --crf=18",
+    "render:all": "npm run render:ep1 && npm run render:ep2 && npm run render:ep3 && npm run render:ep4 && npm run render:ep5 && npm run render:ep6 && npm run render:ep7 && npm run render:ep8 && npm run render:ep9",
+    "render:slides": "remotion still src/index.ts Slide1Full out/slide-1-full.png && remotion still src/index.ts Slide2Switcher out/slide-2-switcher.png && remotion still src/index.ts Slide3Outputs out/slide-3-outputs.png",
+    "render:ep2-slides": "remotion still src/index.ts Ep2Slide1Features out/ep2-slide-1-features.png && remotion still src/index.ts Ep2Slide2SystemSafe out/ep2-slide-2-system-safe.png && remotion still src/index.ts Ep2Slide3Summary out/ep2-slide-3-summary.png",
+    "render:ep3-slides": "remotion still src/index.ts Ep3Slide1Compare out/ep3-slide-1-compare.png && remotion still src/index.ts Ep3Slide2Workflow out/ep3-slide-2-workflow.png && remotion still src/index.ts Ep3Slide3AlphaNote out/ep3-slide-3-alpha-note.png",
+    "render:ep4-slides": "remotion still src/index.ts Ep4Slide1Modes out/ep4-slide-1-modes.png && remotion still src/index.ts Ep4Slide2SafeZone out/ep4-slide-2-safe-zone.png && remotion still src/index.ts Ep4Slide3Summary out/ep4-slide-3-summary.png",
+    "render:ep5-slides": "remotion still src/index.ts Ep5Slide1Signal out/ep5-slide-1-signal.png && remotion still src/index.ts Ep5Slide2Reconnect out/ep5-slide-2-reconnect.png && remotion still src/index.ts Ep5Slide3Summary out/ep5-slide-3-summary.png",
+    "render:ep6-slides": "remotion still src/index.ts Ep6Slide1Controller out/ep6-slide-1-controller.png && remotion still src/index.ts Ep6Slide2SlidesStinger out/ep6-slide-2-slides-stinger.png && remotion still src/index.ts Ep6Slide3Summary out/ep6-slide-3-summary.png",
+    "render:ep7-slides": "remotion still src/index.ts Ep7Slide1Templates out/ep7-slide-1-templates.png && remotion still src/index.ts Ep7Slide2AudioMixer out/ep7-slide-2-audio-mixer.png && remotion still src/index.ts Ep7Slide3Summary out/ep7-slide-3-summary.png",
+    "render:ep8-slides": "remotion still src/index.ts Ep8Slide1TradeOffs out/ep8-slide-1-tradeoffs.png && remotion still src/index.ts Ep8Slide2BuildInPublic out/ep8-slide-2-build-in-public.png && remotion still src/index.ts Ep8Slide3Finale out/ep8-slide-3-finale.png",
+    "render:ep9-slides": "remotion still src/index.ts Ep9Slide1RemoteTally out/ep9-slide-1-remote-tally.png && remotion still src/index.ts Ep9Slide2Redesign out/ep9-slide-2-redesign.png && remotion still src/index.ts Ep9Slide3Installer out/ep9-slide-3-installer.png",
+    "slides:prep": "node scripts/prepare-assets.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "sharp": "^0.33.5",
+    "typescript": "^5.7.2"
+  }
+}
